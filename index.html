@@ -39,16 +39,23 @@
 <p>Angler's Ally does not require account creation and does not collect personally identifiable information (name, email, phone number) from you directly.</p>
 
 <h3>Location (Optional)</h3>
-<p>If you grant location permission, the App may use your device's approximate location solely to rank or filter in-app reference content (such as species commonly found near you). Your location is used on-device only and is never transmitted to our servers or stored remotely. You can revoke location access at any time in iOS Settings → Privacy &amp; Security → Location Services.</p>
+<p>If you grant location permission, the App uses your device's approximate location to rank or filter in-app reference content (such as species commonly found near you) and to show local weather and tide information. We never receive your location, and it is not stored on any server of ours. You can revoke location access at any time in iOS Settings → Privacy &amp; Security → Location Services.</p>
+<p>To show current conditions, the App sends your coordinates (rounded to four decimal places) directly from your device to these third-party weather and tide services, which receive your IP address along with the request:</p>
+<ul>
+  <li><strong>National Weather Service</strong> (<code>api.weather.gov</code>) — for locations in the United States.</li>
+  <li><strong>Open-Meteo</strong> (<code>api.open-meteo.com</code>) — for locations outside the United States, and as a fallback when the National Weather Service is unavailable.</li>
+  <li><strong>Open-Meteo Marine</strong> (<code>marine-api.open-meteo.com</code>) — for tide data where no U.S. tide station is used.</li>
+</ul>
+<p>For U.S. tide predictions, the App finds the nearest NOAA tide station on your device and then requests that station's predictions from <strong>NOAA Tides &amp; Currents</strong> (<code>api.tidesandcurrents.noaa.gov</code>) by station ID only; your coordinates are not sent in that request. These services' own privacy practices govern what they do with the requests they receive.</p>
 
-<h3>Local Data</h3>
-<p>The App stores the following on your device only, using iOS UserDefaults:</p>
+<h3>Local Data and iCloud</h3>
+<p>The App stores the following on your device using iOS UserDefaults:</p>
 <ul>
   <li>Your onboarding completion state</li>
   <li>Your "Remove Ads" purchase flag</li>
   <li>Display and ad-consent preferences</li>
 </ul>
-<p>This data never leaves your device.</p>
+<p>Your saved favorites are also stored in Apple's iCloud key-value storage so they can sync between your own devices signed in to the same Apple ID. This data travels through your personal iCloud account under Apple's privacy terms; it is not sent to us and we cannot read it. You can stop this by disabling iCloud for Angler's Ally in iOS Settings. All other local data never leaves your device.</p>
 
 <h2>Third-Party Services</h2>
 

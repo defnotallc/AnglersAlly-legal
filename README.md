@@ -9,4 +9,4 @@ Public legal pages for the Angler's Ally iOS app, published by Definitely Not A 
 | `support.html` | Support page (App Store Support URL) |
 | `attributions.html` | Image, data, and software attributions |
 
-Contact: defnota.official@gmail.com
+Contact: fish@defnota.com
